@@ -20,9 +20,9 @@
       <td width="50%" align="center">
         <a href="https://github.com/Alto-R/nature-figure-craft">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-nature-figure-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/repo-nature-figure-light.svg" />
-            <img alt="nature-figure-craft" src="./assets/repo-nature-figure-dark.svg" width="100%" />
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-nature-figure-craft-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="./assets/repo-nature-figure-craft-light.svg" />
+            <img alt="nature-figure-craft" src="./assets/repo-nature-figure-craft-dark.svg" width="100%" />
           </picture>
         </a>
       </td>
