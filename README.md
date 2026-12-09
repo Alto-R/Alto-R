@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  Developing <strong>data-driven, optimization, and AI-enabled approaches</strong> for sustainable urban and energy systems —<br />
-  bridging <strong>energy transition</strong>, <strong>large-scale spatial modeling</strong>, and <strong>3D spatial intelligence</strong>.
+  Developing <strong>data-driven, optimization, and AI-enabled approaches</strong> for efficient, resilient, and sustainable cities —<br />
+  focusing on <strong>energy transition</strong>, <strong>urban computing</strong>, and <strong>spatiotemporal intelligence</strong>.
 </p>
 
 ---
@@ -50,9 +50,9 @@
 
 ### Research Focus &amp; Toolkit
 
-- **Urban &amp; Energy Systems** — Energy Transition, Resilient Microgrids, EV-Integrated Photovoltaics, Spatial-Temporal Modeling, Mathematical Optimization
-- **3D Spatial Intelligence** — Large-Scale GIS &amp; Spatial Analysis, 3D Gaussian Splatting (3DGS), Unreal Engine 5, VR Eye-Tracking (PICO / OpenXR)
-- **Scientific Computing &amp; AI** — Python, R, Machine Learning, Publication-Grade Visualization (`matplotlib`, `ggplot2`, `circlize`), AI Agent Skills
+- **Energy Systems &amp; Transition** — Renewable Integration, Resilient Energy Systems, Urban Mobility &amp; EV-Photovoltaics, System Modeling
+- **Spatiotemporal Intelligence** — Urban Computing, Large-Scale Spatial Analysis, Spatiotemporal Modeling, Complex Urban Networks, GIS
+- **Optimization &amp; AI** — Mathematical Optimization, Machine Learning, Data-Driven Decision Making, Python, AI Agent Workflows
 
 ---
 
