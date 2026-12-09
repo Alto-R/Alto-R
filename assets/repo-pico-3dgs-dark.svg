@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 132" width="410" height="132" role="img" aria-label="PICO-UE5-3DGS">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="410" height="2.5" rx="1.25" fill="#3B82F6"/>
+  <text x="0" y="28" class="sans" font-size="18" font-weight="700" fill="#60A5FA">PICO-UE5-3DGS</text>
+  <text x="410" y="28" text-anchor="end" class="mono" font-size="11" fill="#8B949E">UE 5.5 &#183; VR &#183; Python</text>
+  <text x="0" y="56" class="sans" font-size="13" fill="#8B949E">Stream 3D Gaussian Splatting scenes to PICO 4 Enterprise</text>
+  <text x="0" y="75" class="sans" font-size="13" fill="#8B949E">in VR with per-frame eye-gaze logging &amp; 3D gaze mapping.</text>
+  <line x1="0" y1="96" x2="410" y2="96" stroke="#21262D" stroke-width="1"/>
+  <text x="0" y="116" class="mono" font-size="11" fill="#6E7681">Unreal Engine 5.5 &#183; PICO SDK &#183; XV3dGS &#183; OpenXR &#183; Python</text>
+</svg>
